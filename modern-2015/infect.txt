@@ -1,6 +1,6 @@
 ---
 name: Infect
-authour: Tom Ross
+author: Tom Ross
 source: https://mtgtop8.com/event?e=10309&d=259049&f=MO
 ---
 2 Forest

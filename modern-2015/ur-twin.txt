@@ -1,8 +1,7 @@
 ---
-UR Twin
-Player: Dan Lanthier
-Event: WMCQ 2 - Canada
-Date: 05/09/15
+name: UR Twin
+author: Dan Lanthier
+source: https://mtgtop8.com/event?e=10501&d=260117&f=MO
 ---
 4 Deceiver Exarch
 3 Snapcaster Mage
@@ -27,7 +26,7 @@ Date: 05/09/15
 2 Spell Snare
 1 Spell Pierce
 2 Dispel
-Sideboard
+
 1 Vendilion Clique
 1 Roast
 1 Electrolyze

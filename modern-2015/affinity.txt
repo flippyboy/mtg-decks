@@ -1,3 +1,10 @@
+---
+name: Affinity
+author: Aaron Webster
+archetype: Aggro
+tags: [aggro, artifacts]
+source: https://www.mtgtop8.com/event?e=10980&d=262513&f=MO
+---
 4 Arcbound Ravager
 4 Etched Champion
 2 Memnite

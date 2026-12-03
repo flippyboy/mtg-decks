@@ -1,3 +1,11 @@
+---
+name: Grixis Midrange
+author: Corey Burkhart
+archetype: Midrange
+tags: [grixis, midrange]
+source: https://www.mtgtop8.com/event?e=10980&d=262505&f=MO
+---
+
 1 Blood Crypt
 2 Watery Grave
 2 Steam Vents

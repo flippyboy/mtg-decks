@@ -1,3 +1,10 @@
+---
+name: Bloom Titan
+author: Mike Sigrist
+archetype: Control
+tags: [combo, green, lands]
+source: https://www.mtgtop8.com/event?e=10980&d=262501
+---
 4 Amulet of Vigor
 2 Azusa, Lost but Seeking
 4 Primeval Titan

@@ -1,3 +1,10 @@
+---
+name: Elves
+author: Andrew Sullano
+archetype: Aggro
+tags: [aggro, green, creatures]
+source: https://www.mtgtop8.com/event?e=10980&d=262509&f=MO
+---
 3 Lead the Stampede
 4 Collected Company
 2 Ezuri, Renegade Leader

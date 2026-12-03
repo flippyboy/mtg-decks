@@ -5,7 +5,7 @@ archetype: Combo
 tags: [combo, blue, white, black]
 source: https://www.mtgtop8.com/event?e=11159&d=263476&f=MO
 ---
-4 Sleight of Hand
+4 Sleight of Hand (P02) 46
 4 Serum Visions
 3 Spoils of the Vault
 3 Pact of Negation
@@ -15,14 +15,15 @@ source: https://www.mtgtop8.com/event?e=11159&d=263476&f=MO
 4 Phyrexian Unlife
 4 Pentad Prism
 4 Lotus Bloom
-2 Temple of Enlightenment
-4 Temple of Deceit
-3 Seachrome Coast
+4 City of Brass (8ED) 322★
+1 Darkslick Shores
+1 Dreadship Reef
 4 Gemstone Mine
-4 Darkslick Shores
-1 City of Brass
-1 Plains
 1 Island
+1 Plains
+2 Seachrome Coast
+3 Temple of Deceit
+3 Temple of Enlightenment
 4 Simian Spirit Guide
 1 Laboratory Maniac
 

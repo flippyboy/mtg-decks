@@ -32,5 +32,6 @@ source: https://www.mtgtop8.com/event?e=11159&d=263476&f=MO
 2 Hurkyl's Recall
 1 Echoing Truth
 4 Leyline of Sanctity
-3 Spellskite
 1 Pact of Negation
+2 Darkness
+1 Silence

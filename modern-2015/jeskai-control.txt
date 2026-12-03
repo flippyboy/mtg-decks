@@ -1,0 +1,38 @@
+---
+name: Jeskai Control
+author: Gratefuldad
+source: https://mtgtop8.com/event?e=10390&d=259484&f=MO
+---
+1 Sphinx's Revelation
+2 Supreme Verdict
+1 Spell Snare
+1 Vendilion Clique
+1 Mountain
+4 Mana Leak
+3 Tectonic Edge
+3 Lightning Helix
+4 Path to Exile
+4 Lightning Bolt
+4 Snapcaster Mage
+4 Cryptic Command
+4 Celestial Colonnade
+4 Flooded Strand
+4 Scalding Tarn
+2 Steam Vents
+2 Hallowed Fountain
+1 Sacred Foundry
+3 Island
+1 Plains
+3 Remand
+4 Electrolyze
+
+1 Ghost Quarter
+1 Crucible of Worlds
+3 Stony Silence
+1 Wrath of God
+2 Relic of Progenitus
+2 Wear/Tear
+1 Anger of the Gods
+2 Celestial Purge
+1 Vendilion Clique
+1 Lightning Helix

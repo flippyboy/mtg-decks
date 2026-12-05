@@ -2,8 +2,7 @@
 name: Jeskai Tempo
 author: boltsnapbolt
 archetype: Control
-tags: [control, white, blue, red]
-source: https://example.com/decks/jeskai
+tags: [white, blue, red]
 ---
 // Main deck
 2 Serum Visions

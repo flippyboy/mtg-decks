@@ -1,0 +1,37 @@
+---
+name: B/W Tokens
+author: Eric Froehlich
+archetype: Aggro
+tags: [white, black]
+source: https://mtgtop8.com/event?e=10388&d=259459&f=MO
+---
+2 Liliana of the Veil
+3 Sorin, Solemn Visitor
+4 Auriok Champion
+4 Inquisition of Kozilek
+4 Lingering Souls
+4 Spectral Procession
+3 Thoughtseize
+1 Murderous Cut
+4 Path to Exile
+4 Bitterblossom
+4 Intangible Virtue
+2 Arid Mesa
+2 Fetid Heath
+4 Godless Shrine
+1 Isolated Chapel
+4 Marsh Flats
+3 Plains
+1 Swamp
+1 Vault of the Archangel
+3 Windbrisk Heights
+2 Windswept Heath
+
+1 Liliana of the Veil
+2 Spellskite
+2 Celestial Purge
+1 Deathmark
+3 Rest in Peace
+2 Sundering Growth
+2 Timely Reinforcements
+2 Zealous Persecution

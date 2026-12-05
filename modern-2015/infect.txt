@@ -2,6 +2,8 @@
 name: Infect
 author: Tom Ross
 source: https://mtgtop8.com/event?e=10309&d=259049&f=MO
+archetype: Combo
+tags: [green, blue]
 ---
 2 Forest
 4 Gitaxian Probe

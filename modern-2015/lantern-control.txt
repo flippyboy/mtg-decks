@@ -1,0 +1,37 @@
+---
+name: Lantern Control
+author: Zac Elsik
+archetype: Control
+tags: [control, artifacts]
+source: https://mtgtop8.com/event?e=10481&d=259962&f=MO
+---
+1 Ghirapur Aether Grid
+2 Abrupt Decay
+2 Pyrite Spellbomb
+2 Surgical Extraction
+2 Thoughtseize
+3 Pithing Needle
+4 Ancient Stirrings
+4 Mox Opal
+4 Ghoulcaller's Bell
+4 Codex Shredder
+4 Ensnaring Bridge
+4 Inquisition of Kozilek
+4 Lantern of Insight
+3 Spellskite
+1 Forest
+1 Tendo Ice Bridge
+1 Copperline Gorge
+2 Blackcleave Cliffs
+2 Ghost Quarter
+2 Academy Ruins
+4 Llanowar Wastes
+4 Glimmervoid
+
+1 Nature's Claim
+4 Sun Droplet
+3 Pyroclasm
+3 Welding Jar
+2 Grafdigger's Cage
+1 Ancient Grudge
+1 Pithing Needle

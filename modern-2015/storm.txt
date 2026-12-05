@@ -1,0 +1,33 @@
+---
+name: Storm
+author: Nicola Lamberti
+source: https://mtgtop8.com/event?e=11016&d=262698&f=MO
+archetype: Combo
+tags: [blue, red]
+---
+4 Goblin Electromancer
+4 Pyromancer Ascension
+3 Desperate Ravings
+4 Desperate Ritual
+4 Manamorphose
+4 Pyretic Ritual
+4 Thought Scour
+3 Flooded Strand
+3 Island
+1 Mountain
+4 Scalding Tarn
+3 Shivan Reef
+2 Steam Vents
+4 Gitaxian Probe
+2 Grapeshot
+3 Past in Flames
+4 Serum Visions
+4 Sleight of Hand
+
+2 Blood Moon
+2 Echoing Truth
+4 Lightning Bolt
+2 Swan Song
+3 Empty the Warrens
+1 Shattering Spree
+1 Shatterstorm

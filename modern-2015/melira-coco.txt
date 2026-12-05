@@ -1,6 +1,6 @@
 ---
 name: Melira Collected Company
-author: Andrew Toney
+author: Andrew Toney/Jokemon
 archetype: Combo
 tags: [toolbox, creatures, green, white, black]
 source: https://www.mtgtop8.com/event?e=10503&d=260134&f=MO
@@ -19,7 +19,7 @@ source: https://www.mtgtop8.com/event?e=10503&d=260134&f=MO
 3 Verdant Catacombs
 1 Marsh Flats
 2 Anafenza, Kin-Tree Spirit
-1 Varolz, the Scar-Striped
+1 Viscera Seer
 1 Cartel Aristocrat
 1 Murderous Redcap
 1 Melira, Sylvok Outcast

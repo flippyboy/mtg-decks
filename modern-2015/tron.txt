@@ -6,16 +6,16 @@ tags: [artifacts, ramp]
 source: https://example.com/decks/burn
 ---
 1 Eye of Ugin
-4 Urza's Tower
-4 Urza's Power Plant
-4 Urza's Mine
+4 Urza's Tower (8ED) 330★
+4 Urza's Power Plant (8ED) 329★
+4 Urza's Mine (8ED) 328★
 2 Ghost Quarter
 4 Grove of the Burnwillows
 1 Forest
 2 Ugin, the Spirit Dragon
 4 Karn Liberated
 1 All Is Dust
-3 Pyroclasm
+3 [M10] Pyroclasm
 4 Ancient Stirrings
 4 Oblivion Stone
 4 Chromatic Star
@@ -29,11 +29,10 @@ source: https://example.com/decks/burn
 2 Ancient Grudge
 2 Torpor Orb
 1 Crucible of Worlds
-1 Defense Grid
+1 Defense Grid (8ED) 296★
 1 Thragtusk
 3 Nature's Claim
 2 Rending Volley
 1 Ghost Quarter
 1 Spellskite
 1 Wurmcoil Engine
-

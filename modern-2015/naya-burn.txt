@@ -1,5 +1,5 @@
 ---
-name: Burn
+name: Naya Burn
 author: ArcaCrema
 archetype: Aggro
 tags: [burn, red, white, green]

@@ -2,7 +2,7 @@
 name: Grixis Midrange
 author: Corey Burkhart
 archetype: Midrange
-tags: [grixis, midrange]
+tags: [blue, black, red]
 source: https://www.mtgtop8.com/event?e=10980&d=262505&f=MO
 ---
 

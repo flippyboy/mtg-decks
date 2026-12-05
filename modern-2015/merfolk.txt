@@ -2,6 +2,8 @@
 name: Merfolk
 author: Ondrej Strasky
 source: https://mtgtop8.com/event?e=10388&d=259471&f=MO
+archetype: Aggro
+tags: [blue]
 ---
 4 Cursecatcher
 2 Kira, Great Glass-Spinner

@@ -27,14 +27,14 @@ source: https://www.mtgtop8.com/event?e=10980&d=262501
 1 Forest
 2 Hive Mind
 4 Ancient Stirrings
-1 Sleight of Hand
-4 Summer Bloom
+1 Sleight of Hand (9ED) 99★
+4 Summer Bloom (VIS) 122
 4 Serum Visions
 2 Pact of Negation
 4 Summoner's Pact
 1 Slaughter Pact
 
-2 Pyroclasm
+2 [M10] Pyroclasm
 2 Swan Song
 1 Nature's Claim
 2 Seal of Primordium

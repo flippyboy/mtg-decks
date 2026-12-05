@@ -2,13 +2,15 @@
 name: Jeskai Control
 author: Gratefuldad
 source: https://mtgtop8.com/event?e=10390&d=259484&f=MO
+archetype: Control
+tags: [blue, white, red]
 ---
 1 Sphinx's Revelation
 2 Supreme Verdict
 1 Spell Snare
 1 Vendilion Clique
 1 Mountain
-4 Mana Leak
+4 Mana Leak (8ED) 89★
 3 Tectonic Edge
 3 Lightning Helix
 4 Path to Exile
@@ -29,7 +31,7 @@ source: https://mtgtop8.com/event?e=10390&d=259484&f=MO
 1 Ghost Quarter
 1 Crucible of Worlds
 3 Stony Silence
-1 Wrath of God
+1 [10E] Wrath of God
 2 Relic of Progenitus
 2 Wear/Tear
 1 Anger of the Gods

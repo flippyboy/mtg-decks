@@ -13,7 +13,7 @@ source: https://example.com/decks/jeskai
 4 Path to Exile
 1 Spell Snare
 4 Remand
-1 Mana Leak
+1 Mana Leak (8ED) 89★
 3 Cryptic Command
 3 Geist of Saint Traft
 2 Vendilion Clique

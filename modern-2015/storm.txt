@@ -16,15 +16,15 @@ tags: [blue, red]
 3 Island
 1 Mountain
 4 Scalding Tarn
-3 Shivan Reef
+3 [10E] Shivan Reef
 2 Steam Vents
 4 Gitaxian Probe
 2 Grapeshot
 3 Past in Flames
 4 Serum Visions
-4 Sleight of Hand
+4 Sleight of Hand (9ED) 99★
 
-2 Blood Moon
+2 [MMA] Blood Moon
 2 Echoing Truth
 4 Lightning Bolt
 2 Swan Song

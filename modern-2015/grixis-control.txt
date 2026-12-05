@@ -1,12 +1,14 @@
 ---
 name: Grixis Control
+archetype: Control
+tags: [blue, black, red]
 ---
 4 Serum Visions
 4 Thought Scour
 4 Terminate
 2 Spell Snare
 2 Remand
-2 Mana Leak
+2 Mana Leak (8ED) 89★
 4 Lightning Bolt
 3 Kolaghan's Command
 1 Dispel
@@ -30,7 +32,7 @@ name: Grixis Control
 1 Shatterstorm
 2 Anger of the Gods
 1 Vendilion Clique
-1 Magma Spray
+1 [JOU] Magma Spray
 1 Flashfreeze
 1 Countersquall
 4 Fulminator Mage

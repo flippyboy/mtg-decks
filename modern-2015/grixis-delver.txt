@@ -2,6 +2,8 @@
 name: Grixis Delver
 author: chiralane
 source: https://mtgtop8.com/event?e=10094&d=258162&f=MO
+archetype: Aggro
+tags: [blue, black, red]
 ---
 2 Spell Snare
 2 Terminate
@@ -28,7 +30,7 @@ source: https://mtgtop8.com/event?e=10094&d=258162&f=MO
 
 1 Tribute to Hunger
 2 Bitterblossom
-2 Blood Moon
+2 [MMA] Blood Moon
 2 Dispel
 1 Dragon's Claw
 1 Flashfreeze

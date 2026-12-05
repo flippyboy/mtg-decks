@@ -2,11 +2,13 @@
 name: Naya Zoo
 author: Daniel Foster
 source: https://mtgtop8.com/event?e=10481&d=259971&f=MO
+archetype: Aggro
+tags: [creatures, red, white, blue]
 ---
 4 Noble Hierarch
 4 Wild Nacatl
-1 Birds of Paradise
-4 Tarmogoyf
+1 Birds of Paradise (RAV) 153
+4 [MMA] Tarmogoyf
 2 Voice of Resurgence
 2 Scavenging Ooze
 2 Qasali Pridemage

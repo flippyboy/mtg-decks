@@ -15,7 +15,7 @@ source: https://mtgtop8.com/event?e=10481&d=259962&f=MO
 4 Mox Opal
 4 Ghoulcaller's Bell
 4 Codex Shredder
-4 Ensnaring Bridge
+4 [STH] Ensnaring Bridge
 4 Inquisition of Kozilek
 4 Lantern of Insight
 3 Spellskite
@@ -30,7 +30,7 @@ source: https://mtgtop8.com/event?e=10481&d=259962&f=MO
 
 1 Nature's Claim
 4 Sun Droplet
-3 Pyroclasm
+3 [M10] Pyroclasm
 3 Welding Jar
 2 Grafdigger's Cage
 1 Ancient Grudge

@@ -5,11 +5,11 @@ source: https://mtgtop8.com/event?e=10433&d=259719&f=MO
 archetype: Combo
 tags: [green, red]
 ---
-2 Fertile Ground
+2 [LRW] Fertile Ground
 2 Harmonize
 3 Garruk Wildspeaker
 3 Primal Command
-4 Overgrowth
+4 Overgrowth (9ED) 262★
 4 Tooth and Nail
 4 Utopia Sprawl
 1 Courser of Kruphix
@@ -27,8 +27,8 @@ tags: [green, red]
 
 1 Thragtusk
 1 Creeping Corrosion
-2 Choke
+2 [TMP] Choke
 4 Nature's Claim
-3 Blood Moon
+3 [MMA] Blood Moon
 3 Firespout
 1 Scavenging Ooze

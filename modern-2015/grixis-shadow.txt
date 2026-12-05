@@ -13,7 +13,7 @@ tags: [black, blue, red]
 4 Bloodstained Mire
 1 Blood Crypt
 4 Thoughtseize
-1 Serum Visions
+3 Serum Visions
 4 Gitaxian Probe
 4 Thought Scour
 2 Temur Battle Rage

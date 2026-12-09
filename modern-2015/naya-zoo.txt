@@ -3,7 +3,7 @@ name: Naya Zoo
 author: Daniel Foster
 source: https://mtgtop8.com/event?e=10481&d=259971&f=MO
 archetype: Aggro
-tags: [creatures, red, white, blue]
+tags: [creatures, red, white, green]
 ---
 4 Noble Hierarch
 4 Wild Nacatl

@@ -2,7 +2,7 @@
 name: Ad Nauseam
 author: arnemfweise
 archetype: Combo
-tags: [combo, blue, white, black]
+tags: [combo, blue, white, black, red]
 source: https://www.mtgtop8.com/event?e=11159&d=263476&f=MO
 ---
 4 Sleight of Hand (P02) 46

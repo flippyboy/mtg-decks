@@ -33,7 +33,7 @@ tags: [blue, white, red]
 3 Stony Silence
 1 [10E] Wrath of God
 2 Relic of Progenitus
-2 Wear/Tear
+2 Wear // Tear
 1 Anger of the Gods
 2 Celestial Purge
 1 Vendilion Clique

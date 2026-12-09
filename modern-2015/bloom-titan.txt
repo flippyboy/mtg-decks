@@ -1,7 +1,7 @@
 ---
 name: Bloom Titan
 author: Mike Sigrist
-archetype: Control
+archetype: Combo
 tags: [combo, green, lands]
 source: https://www.mtgtop8.com/event?e=10980&d=262501
 ---

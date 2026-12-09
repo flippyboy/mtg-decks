@@ -1,7 +1,7 @@
 ---
 name: Jeskai Tempo
 author: boltsnapbolt
-archetype: Control
+archetype: Tempo
 tags: [white, blue, red]
 ---
 // Main deck

@@ -3,7 +3,6 @@ name: Tron
 author: Ryan Turner
 archetype: Ramp
 tags: [artifacts, ramp]
-source: https://example.com/decks/burn
 ---
 1 Eye of Ugin
 4 Urza's Tower (8ED) 330★
